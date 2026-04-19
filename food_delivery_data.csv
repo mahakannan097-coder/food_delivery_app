@@ -1,0 +1,6 @@
+order_id,customer_id,restaurant,city,order_time,delivery_time,food_type,order_value,payment_method,rating
+1001,C001,Burger King,Chennai,2026-04-18 18:10,2026-04-18 18:40,Fast Food,250,UPI,4
+1002,C002,Dominos,Chennai,2026-04-18 19:00,2026-04-18 19:35,Pizza,450,Card,5
+1003,C003,KFC,Chennai,2026-04-18 20:15,2026-04-18 20:50,Fast Food,350,Cash,3
+1004,C004,Anjappar,Chennai,2026-04-18 13:00,2026-04-18 13:45,South Indian,500,UPI,4
+1005,C005,A2B,Chennai,2026-04-18 08:30,2026-04-18 09:00,Breakfast,150,UPI,5
